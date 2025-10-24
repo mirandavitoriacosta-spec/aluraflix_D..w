@@ -1,24 +1,4 @@
-
-<head>
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
-</head>
-
-<body>
-
-    
-        
-
-    
-    </div>
-    </section>
-    
-    
-    <img src="css.watch?v=A-4KqUcqtBY" />
-    
-    <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
@@ -448,6 +428,85 @@
             }
         }
 
+        .videos-grid {
+            margin-top: 80px;
+            padding: 40px 20px;
+        }
+
+        .grid-title {
+            font-size: 3rem;
+            text-align: center;
+            background: linear-gradient(90deg, #ffd700, #ffed4e, #ffd700);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 50px;
+            animation: gradientText 3s ease infinite;
+            font-weight: 900;
+        }
+
+        .video-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .video-card {
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1) 0%, rgba(255, 140, 0, 0.05) 100%);
+            border: 2px solid #ffd700;
+            border-radius: 20px;
+            overflow: hidden;
+            text-decoration: none;
+            color: #fff;
+            transition: all 0.4s ease;
+            box-shadow: 
+                0 5px 20px rgba(0, 0, 0, 0.5),
+                0 0 20px rgba(255, 215, 0, 0.2);
+            cursor: pointer;
+        }
+
+        .video-card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 
+                0 15px 40px rgba(0, 0, 0, 0.8),
+                0 0 40px rgba(255, 215, 0, 0.6);
+            border-color: #ffed4e;
+        }
+
+        .video-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: all 0.4s ease;
+        }
+
+        .video-card:hover img {
+            transform: scale(1.1);
+            filter: brightness(1.2);
+        }
+
+        .video-info {
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        .video-info h3 {
+            font-size: 1.3rem;
+            color: #ffd700;
+            margin-bottom: 10px;
+            font-weight: 900;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+
+        .video-info p {
+            font-size: 1rem;
+            color: #fff;
+            opacity: 0.9;
+        }
+
         @media (max-width: 768px) {
             header {
                 font-size: 3rem;
@@ -478,6 +537,15 @@
 
             .about-title {
                 font-size: 1.8rem;
+            }
+
+            .grid-title {
+                font-size: 2rem;
+            }
+
+            .video-cards {
+                grid-template-columns: 1fr;
+                gap: 20px;
             }
         }
     </style>
@@ -510,7 +578,55 @@
             <div class="batman-logo"></div>
             <p class="bat-quote">"Eu sou a noite, eu sou a vingança, eu sou o Batman!"</p>
         </div>
+
+        <section class="videos-grid">
+            <h2 class="grid-title">Mais Vídeos do Batman</h2>
+            
+            <div class="video-cards">
+                <a href="https://www.youtube.com/watch?v=knD8Hp09j_g" target="_blank" class="video-card">
+                    <img src="https://img.youtube.com/vi/knD8Hp09j_g/maxresdefault.jpg" alt="LEGO Batman">
+                    <div class="video-info">
+                        <h3>LEGO Batman - O Filme</h3>
+                        <p>Aventura completa do Batman de LEGO</p>
+                    </div>
+                </a>
+
+                <a href="https://www.youtube.com/watch?v=g8evyE9TuYk" target="_blank" class="video-card">
+                    <img src="https://img.youtube.com/vi/g8evyE9TuYk/maxresdefault.jpg" alt="Batman Begins">
+                    <div class="video-info">
+                        <h3>Batman Begins</h3>
+                        <p>A origem do Cavaleiro das Trevas</p>
+                    </div>
+                </a>
+
+                <a href="https://www.youtube.com/watch?v=EXeTwQWrcwY" target="_blank" class="video-card">
+                    <img src="https://img.youtube.com/vi/EXeTwQWrcwY/maxresdefault.jpg" alt="The Dark Knight">
+                    <div class="video-info">
+                        <h3>The Dark Knight</h3>
+                        <p>Batman vs Coringa</p>
+                    </div>
+                </a>
+
+                <a href="https://www.youtube.com/watch?v=mqqft2x_Aa4" target="_blank" class="video-card">
+                    <img src="https://img.youtube.com/vi/mqqft2x_Aa4/maxresdefault.jpg" alt="Batman Arkham">
+                    <div class="video-info">
+                        <h3>Batman Arkham Knight</h3>
+                        <p>Game do Batman</p>
+                    </div>
+                </a>
+
+                <a href="https://www.youtube.com/watch?v=u4SF1_NSlwY" target="_blank" class="video-card">
+                    <img src="https://img.youtube.com/vi/u4SF1_NSlwY/maxresdefault.jpg" alt="Batman Animado">
+                    <div class="video-info">
+                        <h3>Batman Animado</h3>
+                        <p>Série clássica animada</p>
+                    </div>
+                </a>
+            </div>
+        </section>
     </div>
 </body>
 </html>
+
+
     
